@@ -1,0 +1,10 @@
+# Abaikan file upload foto (jangan upload ke GitHub)
+assets/images/photos/*
+!assets/images/photos/.gitkeep
+
+# Abaikan file sistem
+.DS_Store
+Thumbs.db
+
+# Abaikan log
+*.log
